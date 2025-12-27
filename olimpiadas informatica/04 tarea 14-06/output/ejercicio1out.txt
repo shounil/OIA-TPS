@@ -1,0 +1,4 @@
+Los numeros son: 
+7 4 8 
+Los numeros ordeandos de menor a mayor son: 
+4 7 8 
